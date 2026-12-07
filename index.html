@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>LOCK MY SHOW | Cinematic Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-ring"></div>
+    <p>PREPARING YOUR CINEMA EXPERIENCE</p>
+  </div>
+
+  <canvas id="particles"></canvas>
+
+  <div class="film-grain"></div>
+  <div class="vignette"></div>
+
+  <header class="topbar">
+    <div class="brand">LMS<span>®</span></div>
+    <div class="top-label">AN IMMERSIVE CINEMA EXPERIENCE</div>
+    <button id="soundToggle" class="sound-btn">♫ SOUND OFF</button>
+  </header>
+
+  <main id="intro">
+
+    <div class="ambient-light"></div>
+
+    <section class="opening">
+      <p class="eyebrow">THE MAGIC BEGINS HERE</p>
+      <h1 class="opening-line">EVERY STORY HAS</h1>
+      <h1 class="opening-line gold">A DESTINATION.</h1>
+      <p class="opening-sub">AND EVERY DESTINATION HAS A SCREEN.</p>
+    </section>
+
+    <section class="poster-universe" id="posterUniverse">
+      <div class="poster poster-one">
+        <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" alt="Oppenheimer">
+        <span>THE EXPERIENCE</span>
+      </div>
+
+      <div class="poster poster-two">
+        <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Dune">
+        <span>THE ADVENTURE</span>
+      </div>
+
+      <div class="poster poster-three">
+        <img src="https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg" alt="Deadpool and Wolverine">
+        <span>THE ACTION</span>
+      </div>
+
+      <div class="poster poster-four">
+        <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg" alt="Elemental">
+        <span>THE WONDER</span>
+      </div>
+
+      <div class="poster poster-five">
+        <img src="https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg" alt="Avengers">
+        <span>THE LEGACY</span>
+      </div>
+    </section>
+
+    <section class="brand-reveal">
+      <div class="reveal-line"></div>
+      <p class="presenting">PRESENTING AN ALL NEW EXPERIENCE</p>
+
+      <div class="logo-wrap">
+        <h1 class="main-logo">
+          LOCK <span>MY</span> SHOW
+        </h1>
+      </div>
+
+      <p class="tagline">YOUR GATEWAY TO THE BIG SCREEN</p>
+      <p class="micro">DISCOVER · SELECT · EXPERIENCE</p>
+
+      <button id="enterBtn" class="enter-btn">
+        <span>ENTER THE CINEMA</span>
+        <span class="arrow">→</span>
+      </button>
+
+      <button id="skipBtn" class="skip-btn">SKIP INTRO</button>
+    </section>
+
+    <footer class="footer">
+      <span>LOCK MY SHOW © 2026</span>
+      <span>BUILT FOR MOVIE LOVERS</span>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
