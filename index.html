@@ -2,98 +2,451 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
-  <title>LOCK MY SHOW | Cinematic Experience</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050505">
+<title>LOCK MY SHOW | The Grand Premiere</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <div id="loader">
-    <div class="loader-ring"></div>
-    <p>PREPARING YOUR CINEMA EXPERIENCE</p>
+<!-- THEATRE LOADING -->
+<div id="loader">
+  <div class="loader-curtain"></div>
+  <div class="loader-content">
+    <div class="loader-logo">LMS</div>
+    <div class="loader-line"></div>
+    <p>PREPARING THE GRAND PREMIERE</p>
+  </div>
+</div>
+
+<!-- CINEMATIC ATMOSPHERE -->
+<canvas id="particles"></canvas>
+<div class="film-grain"></div>
+<div class="vignette"></div>
+<div class="cinema-light"></div>
+
+<!-- ROLLING POSTER BACKGROUND -->
+<div class="poster-world" id="posterWorld">
+
+  <div class="poster-column column-left">
+    <div class="poster-track">
+      <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg">
+      <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg">
+      <img src="https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg">
+      <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+      <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg">
+      <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg">
+    </div>
   </div>
 
-  <canvas id="particles"></canvas>
+  <div class="poster-column column-right">
+    <div class="poster-track">
+      <img src="https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg">
+      <img src="https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg">
+      <img src="https://image.tmdb.org/t/p/w500/5weKu49pzJCt06OPpjvT80efnQj.jpg">
+      <img src="https://image.tmdb.org/t/p/w500/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg">
+      <img src="https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg">
+      <img src="https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg">
+    </div>
+  </div>
 
-  <div class="film-grain"></div>
-  <div class="vignette"></div>
+</div>
 
-  <header class="topbar">
-    <div class="brand">LMS<span>®</span></div>
-    <div class="top-label">AN IMMERSIVE CINEMA EXPERIENCE</div>
-    <button id="soundToggle" class="sound-btn">♫ SOUND OFF</button>
-  </header>
+<!-- TOP NAVIGATION -->
+<header class="topbar">
+  <div class="brand-mark">L<span>M</span>S.</div>
+  <div class="top-center">A CINEMATIC PROJECT PRESENTATION</div>
+  <div class="top-right">
+    <span class="live-dot"></span>
+    THE GRAND PREMIERE
+  </div>
+</header>
 
-  <main id="intro">
+<!-- SCENE PROGRESS -->
+<div class="scene-progress">
+  <div class="progress-track">
+    <div id="progressFill"></div>
+  </div>
+  <span id="sceneCounter">01 / 10</span>
+</div>
 
-    <div class="ambient-light"></div>
+<!-- MAIN PRESENTATION -->
+<main id="presentation">
 
-    <section class="opening">
-      <p class="eyebrow">THE MAGIC BEGINS HERE</p>
-      <h1 class="opening-line">EVERY STORY HAS</h1>
-      <h1 class="opening-line gold">A DESTINATION.</h1>
-      <p class="opening-sub">AND EVERY DESTINATION HAS A SCREEN.</p>
-    </section>
+  <!-- SCENE 01 -->
+  <section class="scene active" data-scene="1">
+    <div class="scene-overlay"></div>
 
-    <section class="poster-universe" id="posterUniverse">
-      <div class="poster poster-one">
-        <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" alt="Oppenheimer">
-        <span>THE EXPERIENCE</span>
+    <div class="scene-content opening-content">
+      <p class="scene-kicker reveal">A NEW EXPERIENCE AWAITS</p>
+
+      <h1 class="opening-title">
+        <span class="reveal">BEYOND</span>
+        <span class="reveal gold">IMAGINATION.</span>
+      </h1>
+
+      <div class="gold-divider reveal"></div>
+
+      <p class="scene-description reveal">
+        SOME STORIES ARE NOT JUST WATCHED.
+        <br>THEY ARE EXPERIENCED.
+      </p>
+
+      <p class="scene-small reveal">PLEASE TAKE YOUR SEATS.</p>
+    </div>
+  </section>
+
+
+  <!-- SCENE 02 -->
+  <section class="scene" data-scene="2">
+    <div class="theatre-background"></div>
+    <div class="scene-overlay"></div>
+
+    <div class="scene-content">
+      <p class="scene-kicker reveal">THE MAGIC OF CINEMA</p>
+
+      <h1 class="cinema-title reveal">
+        WELCOME TO<br>
+        <span class="gold">THE THEATRE.</span>
+      </h1>
+
+      <p class="scene-description reveal">
+        WHERE LIGHT MEETS DARKNESS.
+        <br>WHERE STORIES COME ALIVE.
+      </p>
+
+      <div class="theatre-details reveal">
+        <span>LIGHTS</span>
+        <span>CAMERA</span>
+        <span>ACTION</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SCENE 03 -->
+  <section class="scene" data-scene="3">
+    <div class="scene-overlay"></div>
+
+    <div class="scene-content">
+      <p class="scene-kicker reveal">A WORLD OF STORIES</p>
+
+      <h1 class="cinema-title reveal">
+        EVERY POSTER.<br>
+        <span class="gold">A NEW WORLD.</span>
+      </h1>
+
+      <p class="scene-description reveal">
+        FROM UNFORGETTABLE CLASSICS
+        <br>TO THE NEXT BIG PREMIERE.
+      </p>
+
+      <p class="scene-small reveal">
+        DISCOVER YOUR NEXT CINEMATIC JOURNEY.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- SCENE 04 -->
+  <section class="scene" data-scene="4">
+    <div class="scene-overlay"></div>
+
+    <div class="cinema-props">
+      <div class="popcorn-object">
+        <div class="prop-emoji">🍿</div>
+        <p>YOUR FAVOURITE<br>CINEMA COMPANION</p>
       </div>
 
-      <div class="poster poster-two">
-        <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Dune">
-        <span>THE ADVENTURE</span>
+      <div class="ticket-object">
+        <div class="ticket-visual">
+          <span>ADMIT ONE</span>
+          <strong>LMS</strong>
+          <small>YOUR CINEMA EXPERIENCE</small>
+        </div>
+        <p>ONE TICKET.<br>ENDLESS MEMORIES.</p>
+      </div>
+    </div>
+
+    <div class="scene-content">
+      <p class="scene-kicker reveal">THE CINEMA RITUAL</p>
+
+      <h1 class="cinema-title reveal">
+        THE TICKET.<br>
+        THE POPCORN.<br>
+        <span class="gold">THE MOMENT.</span>
+      </h1>
+
+      <p class="scene-description reveal">
+        BECAUSE EVERY GREAT MOVIE NIGHT
+        <br>DESERVES A PERFECT BEGINNING.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- SCENE 05 -->
+  <section class="scene" data-scene="5">
+    <div class="scene-overlay"></div>
+
+    <div class="scene-content identity-content">
+      <p class="scene-kicker reveal">NOW PRESENTING</p>
+
+      <div class="identity-glow reveal"></div>
+
+      <h1 class="main-brand reveal">
+        LOCK <span>MY</span> SHOW
+      </h1>
+
+      <div class="gold-divider reveal"></div>
+
+      <p class="main-tagline reveal">
+        YOUR GATEWAY TO THE BIG SCREEN
+      </p>
+
+      <p class="scene-small reveal">
+        DISCOVER · SELECT · EXPERIENCE
+      </p>
+    </div>
+  </section>
+
+
+  <!-- SCENE 06 -->
+  <section class="scene" data-scene="6">
+    <div class="scene-overlay"></div>
+
+    <div class="scene-content welcome-content">
+      <p class="scene-kicker reveal">A MOMENT OF HONOUR</p>
+
+      <p class="welcome-pre reveal">WITH GREAT RESPECT, WE WELCOME</p>
+
+      <h1 class="welcome-title reveal">
+        OUR ESTEEMED<br>
+        <span class="gold">PRINCIPAL</span>
+      </h1>
+
+      <div class="gold-divider reveal"></div>
+
+      <h2 class="principal-name reveal">
+        DR. M. SIVARAJA
+      </h2>
+
+      <p class="principal-role reveal">
+        PRINCIPAL
+      </p>
+
+      <p class="institution reveal">
+        NEHRU INSTITUTE OF TECHNOLOGY
+      </p>
+
+      <p class="welcome-message reveal">
+        YOUR PRESENCE AND ENCOURAGEMENT
+        <br>MAKE THIS PRESENTATION SPECIAL.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- SCENE 07 -->
+  <section class="scene" data-scene="7">
+    <div class="scene-overlay"></div>
+
+    <div class="scene-content academic-content">
+      <p class="scene-kicker reveal">ACADEMIC PRESENTATION</p>
+
+      <h1 class="cinema-title reveal">
+        APPLICATION DESIGN<br>
+        <span class="gold">& DEVELOPMENT</span>
+      </h1>
+
+      <div class="academic-card reveal">
+        <div class="academic-row">
+          <span>COURSE CODE</span>
+          <strong>U23IT101</strong>
+        </div>
+
+        <div class="academic-row">
+          <span>PROJECT CATEGORY</span>
+          <strong>MINI PROJECT</strong>
+        </div>
+
+        <div class="academic-row">
+          <span>DEPARTMENT</span>
+          <strong>INFORMATION TECHNOLOGY</strong>
+        </div>
+
+        <div class="academic-row">
+          <span>INSTITUTION</span>
+          <strong>NEHRU INSTITUTE OF TECHNOLOGY</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SCENE 08 -->
+  <section class="scene" data-scene="8">
+    <div class="scene-overlay"></div>
+
+    <div class="scene-content project-content">
+      <p class="scene-kicker reveal">INTRODUCING THE PROJECT</p>
+
+      <h1 class="cinema-title reveal">
+        NOT JUST MOVIE<br>
+        <span class="gold">DISCOVERY.</span>
+      </h1>
+
+      <p class="scene-description reveal">
+        A DIGITAL CINEMA BOOKING EXPERIENCE.
+      </p>
+
+      <div class="features-grid reveal">
+        <div class="feature-item">
+          <span>01</span>
+          <strong>MOVIE DISCOVERY</strong>
+        </div>
+
+        <div class="feature-item">
+          <span>02</span>
+          <strong>THEATRE SELECTION</strong>
+        </div>
+
+        <div class="feature-item">
+          <span>03</span>
+          <strong>SHOWTIME SELECTION</strong>
+        </div>
+
+        <div class="feature-item">
+          <span>04</span>
+          <strong>INTERACTIVE SEATS</strong>
+        </div>
+
+        <div class="feature-item">
+          <span>05</span>
+          <strong>DEMO BOOKING & QR TICKETS</strong>
+        </div>
+
+        <div class="feature-item">
+          <span>06</span>
+          <strong>FOOD & BOOKING MANAGEMENT</strong>
+        </div>
       </div>
 
-      <div class="poster poster-three">
-        <img src="https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg" alt="Deadpool and Wolverine">
-        <span>THE ACTION</span>
-      </div>
+      <p class="demo-note reveal">
+        A FUNCTIONAL DEMONSTRATION PROJECT.
+        BOOKINGS AND PAYMENTS ARE SIMULATED.
+      </p>
+    </div>
+  </section>
 
-      <div class="poster poster-four">
-        <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg" alt="Elemental">
-        <span>THE WONDER</span>
-      </div>
 
-      <div class="poster poster-five">
-        <img src="https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg" alt="Avengers">
-        <span>THE LEGACY</span>
-      </div>
-    </section>
+  <!-- SCENE 09 -->
+  <section class="scene" data-scene="9">
+    <div class="scene-overlay"></div>
 
-    <section class="brand-reveal">
-      <div class="reveal-line"></div>
-      <p class="presenting">PRESENTING AN ALL NEW EXPERIENCE</p>
+    <div class="scene-content developer-content">
+      <p class="scene-kicker reveal">THE MIND BEHIND THE EXPERIENCE</p>
 
-      <div class="logo-wrap">
-        <h1 class="main-logo">
-          LOCK <span>MY</span> SHOW
-        </h1>
-      </div>
+      <div class="developer-symbol reveal">LMS</div>
 
-      <p class="tagline">YOUR GATEWAY TO THE BIG SCREEN</p>
-      <p class="micro">DISCOVER · SELECT · EXPERIENCE</p>
+      <p class="developer-label reveal">PROJECT DESIGNER & DEVELOPER</p>
 
-      <button id="enterBtn" class="enter-btn">
-        <span>ENTER THE CINEMA</span>
-        <span class="arrow">→</span>
+      <h1 class="developer-name reveal">
+        SABARISH <span class="gold">P</span>
+      </h1>
+
+      <div class="gold-divider reveal"></div>
+
+      <p class="developer-degree reveal">
+        B.TECH · INFORMATION TECHNOLOGY
+      </p>
+
+      <p class="developer-college reveal">
+        NEHRU INSTITUTE OF TECHNOLOGY
+      </p>
+
+      <p class="developer-year reveal">
+        DESIGNED & DEVELOPED · 2026
+      </p>
+    </div>
+  </section>
+
+
+  <!-- SCENE 10 -->
+  <section class="scene" data-scene="10">
+    <div class="curtain-left"></div>
+    <div class="curtain-right"></div>
+    <div class="scene-overlay"></div>
+
+    <div class="scene-content finale-content">
+      <p class="scene-kicker reveal">THE WAIT IS OVER</p>
+
+      <h1 class="final-title reveal">
+        THE SHOW<br>
+        <span class="gold">BEGINS NOW.</span>
+      </h1>
+
+      <div class="gold-divider reveal"></div>
+
+      <p class="scene-description reveal">
+        YOUR SEAT IS WAITING.
+        <br>YOUR STORY STARTS HERE.
+      </p>
+
+      <button id="enterWebsite" class="final-enter reveal">
+        ENTER LOCK MY SHOW <span>→</span>
       </button>
 
-      <button id="skipBtn" class="skip-btn">SKIP INTRO</button>
-    </section>
+      <p class="scene-small reveal">
+        THANK YOU · ENJOY THE EXPERIENCE
+      </p>
+    </div>
+  </section>
 
-    <footer class="footer">
-      <span>LOCK MY SHOW © 2026</span>
-      <span>BUILT FOR MOVIE LOVERS</span>
-    </footer>
+</main>
 
-  </main>
 
-  <script src="script.js"></script>
+<!-- PRESENTATION CONTROLS -->
+<div class="presentation-controls">
+
+  <button id="prevScene" class="control-btn" aria-label="Previous scene">
+    ←
+  </button>
+
+  <button id="playPause" class="control-btn" aria-label="Pause presentation">
+    II
+  </button>
+
+  <button id="nextScene" class="control-btn" aria-label="Next scene">
+    →
+  </button>
+
+</div>
+
+<!-- BOTTOM CONTROLS -->
+<div class="bottom-controls">
+
+  <button id="soundToggle">♫ SOUND OFF</button>
+
+  <button id="fullscreenBtn">⛶ FULLSCREEN</button>
+
+  <button id="skipIntro">SKIP INTRO</button>
+
+</div>
+
+<div id="transitionFlash"></div>
+
+<!-- MEDIAPIPE HAND TRACKING -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+
+<script src="script.js"></script>
+
 </body>
 </html>
